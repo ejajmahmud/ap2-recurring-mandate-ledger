@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ap2-recurring-mandate-ledger"
+version = "0.1.0"
+description = "Enforces AP2 recurring mandates with HMAC-SHA256 verification, rolling caps, and revocations"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+ap2-recurring-mandate-ledger = "ap2_recurring_mandate_ledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ap2_recurring_mandate_ledger*"]
